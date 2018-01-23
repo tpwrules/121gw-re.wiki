@@ -16,19 +16,19 @@ The HAL source code is most easily obtained through STM32CubeMX, by setting up a
 After control is transferred to the firmware by the bootloader and the very basics are initialized, the real firmware begins at `main_loop()`. After most of the hardware and state is initialized, a boot main loop is entered in `finish_sys_init_and_handle_boot_buttons()`. This handles reading the buttons to e.g. enter calibration mode and sets various flags appropriately. Once finished, the main loop begins.
 
 ### Main Loop
-The main loop handles the meter's three major subsystems. The first and most important is measurement and display, along with the second one, calibration. The third is Bluetooth, and the fourth is logging.
+The main loop handles the meter's four major subsystems. The first and most important is measurement and display, along with the second one, calibration. The third is Bluetooth, and the fourth is logging.
 
 ### Measurement and Display
 While there are too many particulars to list here, the basic measurement flow is as follows.
 * The HY3131 signals an interrupt that a new measurement is available.
 * The main loop checks the interrupt flag and notices this. It then calls a specific processor depending on the interrupt and mode.
 * The processor uses the new measurement to update the bargraph, and also averages 16 measurements to generate the display value.
-* The processor applies offset and gain calibration to the averaged measurement, applies a further rolling average filter, stores it in a display variable, then sets a flag that a new measurement was made.
-* The main loop notices the new measurement and applies its own processing based on the displayed value, such as min/max and autoranging.
+* The processor applies offset and gain calibration to the display value, applies a further rolling average filter, stores it in a display variable, then sets a flag that a new measurement was made.
+* The main loop notices the new measurement and applies its own processing based on the display value, such as min/max and autoranging.
 * The display updater notices that a new display value is available and writes it to the display.
 
 ### Calibration
-The meter applies basic calibration to all modes and ranges, though some values are shared. Basic calibration consists of a zero offset and full-scale gain value that is applied to the screen digits directly. The power ranges have two separate pairs of factors for their current and voltage ranges, and the AC current and voltage ranges have additional factors for applying a frequency-dependent offset correction. There are also bonus calibration factors for the internal thermistor, the 50M range, and the frequency range.
+The meter applies basic calibration to all modes and ranges, though some values are shared. Basic calibration consists of a zero offset and full-scale gain value that is applied to the screen digits directly. The power ranges have two separate pairs of factors for their current and voltage ranges, and the AC current and voltage ranges have additional factors for applying a frequency-dependent offset correction. There are also standalone calibration factors for the internal thermistor, the 50M range, and the frequency range.
 
 ### Bluetooth
 The Bluetooth addition is pretty simple. The PC or phone connecting to the meter can send two types of message: a new date and time to change the meter to, or a button press/hold. If it's time to send a Bluetooth packet, the current meter state is packed up and transmitted.
