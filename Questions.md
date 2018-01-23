@@ -21,3 +21,4 @@ This page contains a list of outstanding questions about the meter that can be a
     * `meas_ohms_calc_5M_offset(digits)`
     * `meas_calc_temp_from_dcmv(dcmv)`
     * `calc_internal_temp_core(temp)`
+* How does capacitance mode work?
