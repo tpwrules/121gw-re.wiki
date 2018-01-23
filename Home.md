@@ -4,4 +4,4 @@ This wiki contains information on the hardware, official bootloader, and officia
 
 This wiki is open to editing by everyone. Please do not misuse this or it will be locked down.
 
-If you want to help, can you answer one of the questions on the Question page?
+If you want to help, can you answer one of the questions on the [Questions](https://github.com/tpwrules/121gw-re/wiki/Questions) page?
