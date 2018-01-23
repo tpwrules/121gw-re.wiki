@@ -14,7 +14,7 @@ This page contains a list of outstanding questions about the meter that can be a
     * `meas_ohms_calc_5M_offset(digits)`
     * `meas_calc_temp_from_dcmv(dcmv)`
     * `calc_internal_temp_core(temp)`
-* What do the various offset routines actually do? Why are they necessary? What deficiency do they address? They all seem to operate the same way.
+* What do the various offset routines actually do? Why are they necessary? What deficiency do they address? They all seem to operate the same way. Figure this out and write a page about them.
     * `meas_ohms_calc_50M_offset(digits, factor)`
     * `meas_calc_ac_freq_dependent_offset(range, digits)`
     * `meas_ohms_calc_5M_offset(digits)`
