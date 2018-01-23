@@ -5,3 +5,4 @@ This page contains a list of outstanding questions about the meter that can be a
 * What are the option byte values in the STM32?
 * Dump the bootloader.
 * Information on the LCD segments.
+* What RTC chip is used?
