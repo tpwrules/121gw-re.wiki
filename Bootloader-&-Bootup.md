@@ -14,4 +14,4 @@ The bootloader occupies addresses 0x08000000 (start of flash) to 0x08006000 (sta
 * The programmed firmware is now running with full control over the hardware.
 
 ## Firmware Format
-The EEVBlog.bin file is just a binary that the IAP routine programs at 0x08006000 onward. While it can technically have any contents, it must start with a Vector Table so that the bootloader can properly transfer control.
+The EEVBlog.bin file is just a blob of bytes that the IAP routine programs at 0x08006000 onward. While it can technically have any contents, it must start with a Vector Table so that the bootloader can properly transfer control.
