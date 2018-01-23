@@ -1,7 +1,7 @@
 This page contains information about the hardware features of the 121GW.
 
 ## Main Processor
-* STM32L152D family chip, exact unknown
+* STM32L152ZDT6 chip
 * xx RAM, xx ROM, xx EEPROM
 * xx MHz
 
