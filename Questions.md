@@ -6,6 +6,7 @@ This page contains a list of outstanding questions about the meter that can be a
 * Dump the bootloader.
 * Information on the LCD segments.
 * What RTC chip is used?
+* What frequency do the TIM2 and TIM3 interrupts fire at?
 
 ## Firmware
 * Pull a table out of the firmware.
