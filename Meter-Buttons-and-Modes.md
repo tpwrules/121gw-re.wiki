@@ -1,7 +1,8 @@
 This page describes the meter's buttons and switches. After are the meter's measurement modes and the transitions between them. There are also references to functions and variables in the decompilation which control the relevant behavior.
 
 # Buttons and Such
-The meter has three user input methods: The 8 range switch positions, the 8 buttons, and the 2 jack position sensors.
+The meter has three user input methods: The 8 range switch positions, the 8 buttons, and the 2 jack position sensors.  
+The range switch and buttons do not have hardware debouncing (R/C not populated on the schematic), and need internal GPIO pull-ups to be enabled.
 
 ### Range Switch
 The range switch is connected to the lowest 8 bits of GPIOG. The leftmost switch position is connected to GPIOG7 and the rightmost to GPIOG0, with the middle as expected. The switch inputs are active low.
