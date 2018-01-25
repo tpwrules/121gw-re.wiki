@@ -2,8 +2,6 @@ This page contains a list of outstanding questions about the meter that can be a
 
 ## Hardware
 
-* What are the option byte values in the STM32?
-* Dump the bootloader.
 * Information on the LCD segments.
 * What frequency do the TIM2 and TIM3 interrupts fire at?
 
