@@ -19,5 +19,3 @@ This page contains a list of outstanding questions about the meter that can be a
     * `meas_calc_temp_from_dcmv(dcmv)`
     * `calc_internal_temp_core(temp)`
 * How does capacitance mode work?
-
-*This is really a basic question "How to get assembly out of bin file ??"
