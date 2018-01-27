@@ -1,8 +1,8 @@
 This page contains information about the hardware features of the 121GW.
 
 ## Main Processor
-* STM32L152ZDT6 ARM Cortex-M3, LQFP144 package
-* 48KB RAM, 384KB ROM, 12KB EEPROM
+* STM32L152ZDT6 ARM Cortex-M3, LQFP144 package, Category 4
+* 48KB RAM, 384KB ROM (the first 24KB is used by the bootloader, rest should be available for user code), 12KB EEPROM
 * 4MHz crystal, xx MHz (will prob need to know option bytes and read code more to get this. also it gets switched during SD access in `log_try_flush_samples_from_eeprom()`)
 
 ## Measurement Frontend
