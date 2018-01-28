@@ -7,7 +7,7 @@ The firmware stores user settings, calibration data, and log samples in the STM3
 The firmware uses the ADC to read battery voltage and the internal temperature sensor. The battery level detector is connected to channel 1 and the temperature sensor to channel 0.
 
 ### LCD
-The LCD peripheral drives the shiny segment LCD attached to the meter. The screen uses four commons, COM0-3, and at least 40 segments, SEG39-0. TODO: figure out what segments it uses and also get a segment map somehow
+The LCD peripheral drives the shiny segment LCD attached to the meter. The screen has 4 commons numbered COM0-3 and 40 segments numbered SEG0-39. The lines are connected directly from the LCD to the STM32, except that STM32 SEG26 is skipped (so that LCD SEG26 is connected to STM32 SEG27, and STM32 SEG40 is the last segment used). TODO: figure out what segments it uses and also get a segment map somehow
 
 ### TIM2
 TIM2 overflow is used by the firmware for timing control. The interrupt handler (`TIM2_interrupt()`) mostly updates a large pile of timers and sets flags when they expire. The interrupt frequency is ??????
